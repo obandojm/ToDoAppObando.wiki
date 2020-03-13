@@ -1,0 +1,1 @@
+6- HU Delete TODO: el usuario podrá eliminar recordatorios
